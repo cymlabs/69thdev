@@ -19,6 +19,7 @@ import {
   Shuffle,
   Layers,
   Search,
+  LayoutDashboard,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
@@ -157,6 +158,17 @@ const componentCatalog = [
     preview: 'split-hero',
   },
   {
+    id: 'cmp_hero_003',
+    name: 'Minimalist Hero',
+    category: 'Heroes',
+    quality: 'Elite',
+    layoutGrammar: ['center-stack', 'generous-spacing'],
+    surfaceGrammar: ['clean', 'subtle-accent'],
+    motionSignature: ['fade-up', 'typing-effect'],
+    pairsWellWith: ['Logo Cloud', 'Features'],
+    preview: 'minimal-hero',
+  },
+  {
     id: 'cmp_cta_001',
     name: 'Magnetic CTA Card',
     category: 'CTAs',
@@ -166,6 +178,28 @@ const componentCatalog = [
     motionSignature: ['scale-in', 'hover-lift', 'magnetic'],
     pairsWellWith: ['Hero', 'Features'],
     preview: 'magnetic-cta',
+  },
+  {
+    id: 'cmp_cta_002',
+    name: 'Banner CTA',
+    category: 'CTAs',
+    quality: 'Elite',
+    layoutGrammar: ['horizontal', 'split-content-action'],
+    surfaceGrammar: ['gradient-bg', 'border-glow'],
+    motionSignature: ['fade-up', 'pulse'],
+    pairsWellWith: ['Footer', 'Pricing'],
+    preview: 'banner-cta',
+  },
+  {
+    id: 'cmp_cta_003',
+    name: 'Inline CTA',
+    category: 'CTAs',
+    quality: 'Elite',
+    layoutGrammar: ['inline', 'text-cta-pair'],
+    surfaceGrammar: ['minimal', 'underline-accent'],
+    motionSignature: ['hover-underline', 'arrow-slide'],
+    pairsWellWith: ['Content', 'Features'],
+    preview: 'inline-cta',
   },
   {
     id: 'cmp_nav_001',
@@ -179,6 +213,28 @@ const componentCatalog = [
     preview: 'floating-nav',
   },
   {
+    id: 'cmp_nav_002',
+    name: 'Sidebar Nav',
+    category: 'Navigation',
+    quality: 'Elite',
+    layoutGrammar: ['vertical', 'fixed-left'],
+    surfaceGrammar: ['solid-bg', 'icon-labels'],
+    motionSignature: ['expand-hover', 'indicator-slide'],
+    pairsWellWith: ['Dashboard', 'App Layout'],
+    preview: 'sidebar-nav',
+  },
+  {
+    id: 'cmp_nav_003',
+    name: 'Mega Menu Nav',
+    category: 'Navigation',
+    quality: 'Elite',
+    layoutGrammar: ['horizontal', 'dropdown-grid'],
+    surfaceGrammar: ['glass', 'grid-layout'],
+    motionSignature: ['fade-down', 'stagger-children'],
+    pairsWellWith: ['Hero', 'Complex Sites'],
+    preview: 'mega-nav',
+  },
+  {
     id: 'cmp_pricing_001',
     name: 'Bento Pricing Grid',
     category: 'Pricing',
@@ -188,6 +244,28 @@ const componentCatalog = [
     motionSignature: ['fade-up', 'hover-lift'],
     pairsWellWith: ['Hero', 'FAQ', 'CTA'],
     preview: 'bento-pricing',
+  },
+  {
+    id: 'cmp_pricing_002',
+    name: 'Toggle Pricing',
+    category: 'Pricing',
+    quality: 'Elite',
+    layoutGrammar: ['toggle-switch', 'two-tier'],
+    surfaceGrammar: ['cards', 'toggle-accent'],
+    motionSignature: ['fade-in', 'number-morph'],
+    pairsWellWith: ['Hero', 'Testimonials'],
+    preview: 'toggle-pricing',
+  },
+  {
+    id: 'cmp_pricing_003',
+    name: 'Comparison Table',
+    category: 'Pricing',
+    quality: 'Elite',
+    layoutGrammar: ['table-grid', 'sticky-header'],
+    surfaceGrammar: ['alternating-rows', 'highlight-column'],
+    motionSignature: ['fade-up', 'row-hover'],
+    pairsWellWith: ['Features', 'FAQ'],
+    preview: 'comparison-pricing',
   },
   {
     id: 'cmp_feature_001',
@@ -201,6 +279,28 @@ const componentCatalog = [
     preview: 'icon-features',
   },
   {
+    id: 'cmp_feature_002',
+    name: 'Alternating Features',
+    category: 'Features',
+    quality: 'Elite',
+    layoutGrammar: ['alternating', 'image-text-split'],
+    surfaceGrammar: ['clean', 'image-visual'],
+    motionSignature: ['fade-up', 'image-parallax'],
+    pairsWellWith: ['Hero', 'Testimonials'],
+    preview: 'alternating-features',
+  },
+  {
+    id: 'cmp_feature_003',
+    name: 'Bento Feature Cards',
+    category: 'Features',
+    quality: 'Elite',
+    layoutGrammar: ['bento', 'varied-sizes'],
+    surfaceGrammar: ['glass', 'gradient-hover'],
+    motionSignature: ['stagger-in', 'hover-glow'],
+    pairsWellWith: ['Hero', 'Pricing'],
+    preview: 'bento-features',
+  },
+  {
     id: 'cmp_testimonial_001',
     name: 'Carousel Testimonials',
     category: 'Testimonials',
@@ -210,6 +310,17 @@ const componentCatalog = [
     motionSignature: ['slide', 'fade-transition'],
     pairsWellWith: ['Pricing', 'CTA'],
     preview: 'carousel-testimonials',
+  },
+  {
+    id: 'cmp_testimonial_002',
+    name: 'Grid Testimonials',
+    category: 'Testimonials',
+    quality: 'Elite',
+    layoutGrammar: ['masonry', 'varied-heights'],
+    surfaceGrammar: ['cards', 'quote-marks'],
+    motionSignature: ['fade-up', 'hover-lift'],
+    pairsWellWith: ['Features', 'Pricing'],
+    preview: 'grid-testimonials',
   },
   {
     id: 'cmp_footer_001',
@@ -223,6 +334,17 @@ const componentCatalog = [
     preview: 'minimal-footer',
   },
   {
+    id: 'cmp_footer_002',
+    name: 'Newsletter Footer',
+    category: 'Footer',
+    quality: 'Elite',
+    layoutGrammar: ['newsletter-top', 'links-below'],
+    surfaceGrammar: ['gradient-section', 'input-inline'],
+    motionSignature: ['fade-up', 'input-focus'],
+    pairsWellWith: ['CTA', 'All Sections'],
+    preview: 'newsletter-footer',
+  },
+  {
     id: 'cmp_form_001',
     name: 'Contact Form Glass',
     category: 'Forms',
@@ -232,6 +354,17 @@ const componentCatalog = [
     motionSignature: ['fade-up', 'input-float'],
     pairsWellWith: ['Contact Section', 'CTA'],
     preview: 'glass-form',
+  },
+  {
+    id: 'cmp_form_002',
+    name: 'Multi-Step Form',
+    category: 'Forms',
+    quality: 'Elite',
+    layoutGrammar: ['wizard', 'progress-bar'],
+    surfaceGrammar: ['cards', 'step-indicator'],
+    motionSignature: ['slide-transition', 'progress-animate'],
+    pairsWellWith: ['Onboarding', 'Signup'],
+    preview: 'multistep-form',
   },
 ];
 
@@ -276,6 +409,453 @@ const formatTokens = (tokens) =>
   Object.entries(tokens)
     .map(([key, value]) => `${key}: ${value}`)
     .join('\n');
+
+const previewPalette = (genome) => ({
+  surface0: genome.tokens['--surface-0'],
+  surface1: genome.tokens['--surface-1'],
+  surface2: genome.tokens['--surface-2'] || genome.tokens['--surface-1'],
+  accent: genome.tokens['--accent'],
+  text: genome.tokens['--text-1'],
+  textMuted: genome.tokens['--text-2'],
+});
+
+const PreviewBlock = ({ label, value, palette }) => (
+  <div
+    style={{
+      padding: '8px 10px',
+      borderRadius: 12,
+      background: palette.surface2,
+      color: palette.text,
+      display: 'grid',
+      gap: 4,
+      fontSize: 12,
+    }}
+  >
+    <span style={{ color: palette.textMuted }}>{label}</span>
+    <strong>{value}</strong>
+  </div>
+);
+
+const previewRenderers = {
+  'gradient-hero': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        background: 'linear-gradient(135deg, rgba(139,92,246,0.35), rgba(236,72,153,0.28))',
+        color: palette.text,
+        display: 'grid',
+        gap: 10,
+        padding: 18,
+        borderRadius: 14,
+        border: '1px solid rgba(255,255,255,0.08)',
+      }}
+    >
+      <div className="badge" style={{ background: 'rgba(255,255,255,0.1)', color: palette.text }}>
+        <Sparkles size={14} /> Supercharge launches
+      </div>
+      <div style={{ fontSize: 20, fontWeight: 800 }}>Hero headline</div>
+      <p style={{ color: palette.textMuted, margin: 0 }}>Concise value prop with CTA.</p>
+      <div className="flex-row" style={{ gap: 8 }}>
+        <button className="primary-btn" style={{ padding: '10px 14px' }}>
+          Get started
+        </button>
+        <button className="secondary-btn" style={{ padding: '10px 14px' }}>
+          Book demo
+        </button>
+      </div>
+    </div>
+  ),
+  'split-hero': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        display: 'grid',
+        gridTemplateColumns: '1.2fr 0.8fr',
+        gap: 12,
+      }}
+    >
+      <div
+        style={{
+          background: palette.surface1,
+          borderRadius: 14,
+          padding: 14,
+          display: 'grid',
+          gap: 8,
+        }}
+      >
+        <div style={{ fontSize: 18, fontWeight: 800 }}>Split hero layout</div>
+        <p style={{ color: palette.textMuted, margin: 0 }}>Content with hierarchy and CTA.</p>
+        <button className="primary-btn" style={{ padding: '10px 12px', width: 'fit-content' }}>
+          Launch
+        </button>
+      </div>
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(14,165,233,0.2), rgba(244,114,182,0.2))',
+          borderRadius: 14,
+          border: '1px solid rgba(255,255,255,0.08)',
+        }}
+      />
+    </div>
+  ),
+  'minimal-hero': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        padding: 18,
+        background: palette.surface1,
+        borderRadius: 14,
+        display: 'grid',
+        gap: 8,
+      }}
+    >
+      <div style={{ fontSize: 20, fontWeight: 800 }}>Minimal hero</div>
+      <p style={{ color: palette.textMuted, margin: 0 }}>Spacious layout with single CTA.</p>
+      <button className="secondary-btn" style={{ width: 'fit-content' }}>
+        Explore
+      </button>
+    </div>
+  ),
+  'magnetic-cta': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        background: palette.surface1,
+        borderRadius: 14,
+        padding: 16,
+        display: 'grid',
+        gap: 8,
+        border: '1px solid rgba(255,255,255,0.08)',
+      }}
+    >
+      <div className="flex-row" style={{ gap: 8, color: palette.text }}>
+        <Zap size={14} /> Magnetic CTA
+      </div>
+      <p style={{ color: palette.textMuted, margin: 0 }}>Springy hover with glow accent.</p>
+      <button className="primary-btn" style={{ padding: '10px 12px' }}>
+        Upgrade now
+      </button>
+    </div>
+  ),
+  'banner-cta': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        borderRadius: 14,
+        padding: 16,
+        background: 'linear-gradient(120deg, rgba(99,102,241,0.32), rgba(236,72,153,0.3))',
+        display: 'grid',
+        gridTemplateColumns: '1.2fr 0.8fr',
+        gap: 12,
+      }}
+    >
+      <div>
+        <div style={{ fontWeight: 800 }}>Banner CTA</div>
+        <p style={{ margin: '6px 0', color: palette.textMuted }}>Inline value + action.</p>
+      </div>
+      <div className="flex-row" style={{ gap: 8, justifyContent: 'flex-end' }}>
+        <button className="secondary-btn">Learn more</button>
+        <button className="primary-btn">Start</button>
+      </div>
+    </div>
+  ),
+  'inline-cta': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        borderRadius: 14,
+        padding: 14,
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        background: palette.surface1,
+      }}
+    >
+      <span style={{ color: palette.text }}>Inline CTA</span>
+      <span style={{ color: palette.accent, fontWeight: 700 }}>Read the guide →</span>
+    </div>
+  ),
+  'floating-nav': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        background: palette.surface1,
+        borderRadius: 14,
+        padding: 12,
+        display: 'flex',
+        gap: 8,
+        alignItems: 'center',
+      }}
+    >
+      {["Product", "Solutions", "Docs", "Pricing"].map((item) => (
+        <span key={item} style={{ color: palette.text, fontWeight: 600, fontSize: 12 }}>
+          {item}
+        </span>
+      ))}
+      <span style={{ marginLeft: 'auto', color: palette.accent, fontWeight: 700 }}>Launch</span>
+    </div>
+  ),
+  'sidebar-nav': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        display: 'grid',
+        gridTemplateColumns: '0.35fr 1fr',
+        gap: 10,
+      }}
+    >
+      <div
+        style={{
+          background: palette.surface1,
+          borderRadius: 12,
+          padding: 10,
+          display: 'grid',
+          gap: 8,
+        }}
+      >
+        {["Home", "Dashboard", "Team", "Settings"].map((item, idx) => (
+          <div key={item} className="flex-row" style={{ gap: 6, color: idx === 1 ? palette.accent : palette.text }}>
+            <LayoutDashboard size={14} /> {item}
+          </div>
+        ))}
+      </div>
+      <div
+        style={{ background: palette.surface1, borderRadius: 12, padding: 12, color: palette.text }}
+      >
+        App canvas
+      </div>
+    </div>
+  ),
+  'mega-nav': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        background: palette.surface1,
+        borderRadius: 14,
+        padding: 12,
+        display: 'grid',
+        gap: 8,
+      }}
+    >
+      <div className="flex-row" style={{ gap: 10, color: palette.text }}>
+        {["Product", "Developers", "Company"].map((item) => (
+          <span key={item}>{item}</span>
+        ))}
+      </div>
+      <div className="grid-auto" style={{ gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
+        {['Builder', 'API', 'Blog', 'Careers'].map((item) => (
+          <PreviewBlock key={item} label={item} value="Explore" palette={palette} />
+        ))}
+      </div>
+    </div>
+  ),
+  'bento-pricing': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        display: 'grid',
+        gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
+        gap: 10,
+      }}
+    >
+      {['Starter', 'Pro', 'Enterprise'].map((tier, idx) => (
+        <PreviewBlock key={tier} label={tier} value={`$${(idx + 1) * 24}/mo`} palette={palette} />
+      ))}
+    </div>
+  ),
+  'toggle-pricing': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        padding: 14,
+        background: palette.surface1,
+        borderRadius: 12,
+        display: 'grid',
+        gap: 10,
+      }}
+    >
+      <div className="flex-row" style={{ gap: 8, color: palette.text }}>
+        <span style={{ fontWeight: 700 }}>Billing</span>
+        <span className="badge" style={{ background: 'rgba(255,255,255,0.08)', color: palette.text }}>
+          Toggle monthly/annual
+        </span>
+      </div>
+      <div className="grid-auto">
+        <PreviewBlock label="Monthly" value="$34" palette={palette} />
+        <PreviewBlock label="Annual" value="$28" palette={palette} />
+      </div>
+    </div>
+  ),
+  'comparison-pricing': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        padding: 14,
+        background: palette.surface1,
+        borderRadius: 12,
+        display: 'grid',
+        gap: 8,
+      }}
+    >
+      <PreviewBlock label="LCP" value="1.2s" palette={palette} />
+      <PreviewBlock label="CLS" value="0.05" palette={palette} />
+      <PreviewBlock label="Uptime" value="99.99%" palette={palette} />
+    </div>
+  ),
+  'icon-features': (palette) => (
+    <div className="grid-auto" style={{ height: '100%', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
+      {['Realtime', 'Secure', 'Snappy', 'Composable'].map((item) => (
+        <PreviewBlock key={item} label={item} value="Elite" palette={palette} />
+      ))}
+    </div>
+  ),
+  'alternating-features': (palette) => (
+    <div style={{ height: '100%', display: 'grid', gap: 10 }}>
+      <PreviewBlock label="Feature A" value="Left text" palette={palette} />
+      <PreviewBlock label="Feature B" value="Right image" palette={palette} />
+    </div>
+  ),
+  'bento-features': (palette) => (
+    <div className="grid-auto" style={{ height: '100%', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))' }}>
+      {['Speed', 'Coverage', 'Design', 'Docs', 'A11y', 'Motion'].map((item) => (
+        <PreviewBlock key={item} label={item} value="A+" palette={palette} />
+      ))}
+    </div>
+  ),
+  'carousel-testimonials': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        background: palette.surface1,
+        borderRadius: 12,
+        padding: 14,
+        display: 'grid',
+        gap: 8,
+      }}
+    >
+      <p style={{ margin: 0, color: palette.text }}>
+        “Elite quality, consistent craft.”
+      </p>
+      <span style={{ color: palette.textMuted }}>Lead Designer, DTC</span>
+    </div>
+  ),
+  'grid-testimonials': (palette) => (
+    <div className="grid-auto" style={{ height: '100%', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
+      {['Flow state', 'Team ready', 'Codegen'].map((item) => (
+        <PreviewBlock key={item} label={item} value="5/5" palette={palette} />
+      ))}
+    </div>
+  ),
+  'minimal-footer': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        padding: 14,
+        background: palette.surface1,
+        borderRadius: 12,
+        display: 'flex',
+        alignItems: 'center',
+        gap: 12,
+        color: palette.text,
+      }}
+    >
+      <span>© Vibecoder</span>
+      <span style={{ color: palette.textMuted }}>Docs</span>
+      <span style={{ color: palette.textMuted }}>Privacy</span>
+    </div>
+  ),
+  'newsletter-footer': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        padding: 14,
+        background: palette.surface1,
+        borderRadius: 12,
+        display: 'grid',
+        gap: 8,
+        color: palette.text,
+      }}
+    >
+      <strong>Stay ahead</strong>
+      <div className="flex-row" style={{ gap: 8 }}>
+        <div
+          style={{
+            flex: 1,
+            padding: '8px 10px',
+            borderRadius: 10,
+            background: palette.surface2,
+            color: palette.textMuted,
+            fontSize: 12,
+          }}
+        >
+          you@elite.design
+        </div>
+        <button className="primary-btn">Join</button>
+      </div>
+    </div>
+  ),
+  'glass-form': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        background: palette.surface1,
+        borderRadius: 14,
+        padding: 14,
+        display: 'grid',
+        gap: 10,
+        color: palette.text,
+      }}
+    >
+      <div className="badge" style={{ background: 'rgba(255,255,255,0.08)', color: palette.text }}>
+        Contact
+      </div>
+      <div style={{ background: palette.surface2, borderRadius: 10, padding: 8 }}>Name</div>
+      <div style={{ background: palette.surface2, borderRadius: 10, padding: 8 }}>Email</div>
+      <button className="primary-btn">Submit</button>
+    </div>
+  ),
+  'multistep-form': (palette) => (
+    <div
+      style={{
+        height: '100%',
+        background: palette.surface1,
+        borderRadius: 14,
+        padding: 14,
+        display: 'grid',
+        gap: 10,
+        color: palette.text,
+      }}
+    >
+      <div className="flex-row" style={{ gap: 8, color: palette.text }}>
+        <span style={{ fontWeight: 700 }}>Step 2/4</span>
+        <span style={{ color: palette.textMuted }}>Details</span>
+      </div>
+      <div className="grid-auto">
+        <PreviewBlock label="Team size" value="12" palette={palette} />
+        <PreviewBlock label="Stack" value="Next.js" palette={palette} />
+      </div>
+      <button className="primary-btn">Next</button>
+    </div>
+  ),
+};
+
+const ComponentPreview = ({ previewId, genomeKey = 'gen_neo_glass_07', height = 180 }) => {
+  const palette = previewPalette(genomes[genomeKey]);
+  const render = previewRenderers[previewId];
+  return (
+    <div style={{ position: 'relative', height, overflow: 'hidden' }}>
+      <motion.div
+        key={previewId}
+        initial={{ opacity: 0.6, y: 12 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.35 }}
+        style={{ height: '100%' }}
+      >
+        {render ? render(palette) : <div style={{ height: '100%', background: palette.surface1 }} />}
+      </motion.div>
+    </div>
+  );
+};
 
 const buildCodeSnippet = (component, genomeKey) => {
   const genome = genomes[genomeKey];
@@ -355,6 +935,9 @@ function App() {
     setAnalysisResults(null);
     await new Promise((resolve) => setTimeout(resolve, 2400));
     setAnalyzing(false);
+    const heroReplacement = componentCatalog.find((item) => item.id === 'cmp_hero_001');
+    const ctaReplacement = componentCatalog.find((item) => item.id === 'cmp_cta_001');
+    const navReplacement = componentCatalog.find((item) => item.id === 'cmp_nav_001');
     setAnalysisResults({
       totalComponents: 12,
       potentialLift: '156%',
@@ -364,21 +947,21 @@ function App() {
           current: 'Generic Bootstrap Hero',
           issue: 'Template smell, no hierarchy, cluttered CTA layout',
           severity: 'high',
-          replacement: componentCatalog[0],
+          replacement: heroReplacement,
           impact: '+85% engagement',
         },
         {
           current: 'Default Material-UI Card',
           issue: 'Heavy shadows, 2018 aesthetic, no motion',
           severity: 'medium',
-          replacement: componentCatalog[2],
+          replacement: ctaReplacement,
           impact: '+45% click-through',
         },
         {
           current: 'Static Header Bar',
           issue: 'No depth, boring, takes too much space',
           severity: 'low',
-          replacement: componentCatalog[3],
+          replacement: navReplacement,
           impact: '+30% scroll depth',
         },
       ],
@@ -654,6 +1237,7 @@ function App() {
                     transition={{ duration: 0.2 }}
                     style={{ padding: 18, display: 'grid', gap: 10 }}
                   >
+                    <ComponentPreview previewId={item.preview} genomeKey={selectedGenome} height={150} />
                     <div className="flex-between">
                       <div style={{ fontWeight: 700 }}>{item.name}</div>
                       <div className="tag" style={{ background: 'rgba(74,222,128,0.08)', color: '#a7f3d0' }}>
@@ -690,6 +1274,10 @@ function App() {
                 <button className="secondary-btn" onClick={() => setSelectedComponent(null)}>
                   Back to catalog
                 </button>
+              </div>
+
+              <div className="glass-card" style={{ padding: 12 }}>
+                <ComponentPreview previewId={selectedComponent.preview} genomeKey={selectedGenome} height={220} />
               </div>
 
               <div className="detail-grid">
